@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relatório Anual de Produção</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 2%;
+      background-color: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      width: 95%;
+      max-width: 800px;
+      background-color: #d9f2f2;
+      padding: 2rem;
+      border-radius: 0.8rem;
+      box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      font-size: 1.5rem;
+      color: #333;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 1rem;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 0.8rem;
+      text-align: center;
+    }
+
+    th {
+      background-color: #fff;
+      font-weight: bold;
+    }
+
+    td:first-child {
+      text-align: left;
+    }
+
+    /* Responsividade */
+    @media (max-width: 768px) {
+      body {
+        padding: 1rem;
+      }
+
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+
+      thead {
+        display: none;
+      }
+
+      tr {
+        margin-bottom: 1rem;
+        border: 1px solid #ccc;
+        border-radius: 0.5rem;
+        padding: 0.5rem;
+        background-color: #fff;
+      }
+
+      td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+      }
+
+      td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 1rem;
+        width: 45%;
+        text-align: left;
+        font-weight: bold;
+        color: #333;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Relatório anual de produção de peças</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>DESCRIÇÃO</th>
+          <th>QUANTIDADE</th>
+          <th>VALOR</th>
+          <th>PERÍODO DE PRODUÇÃO</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="Descrição">Placa mãe NVIDIA</td>
+          <td data-label="Quantidade">500</td>
+          <td data-label="Valor">1.600,00</td>
+          <td data-label="Período">03/01/2023 - 03/31/2023</td>
+        </tr>
+        <tr>
+          <td data-label="Descrição">Fonte Gamemax</td>
+          <td data-label="Quantidade">450</td>
+          <td data-label="Valor">350,00</td>
+          <td data-label="Período">02/01/2023 - 02/29/2023</td>
+        </tr>
+        <tr>
+          <td data-label="Descrição">Processador AMD 3.7GHz</td>
+          <td data-label="Quantidade">1.000</td>
+          <td data-label="Valor">587,00</td>
+          <td data-label="Período">02/01/2023 - 02/29/2023</td>
+        </tr>
+        <tr>
+          <td data-label="Descrição">Memória DDR4 8G</td>
+          <td data-label="Quantidade">2.000</td>
+          <td data-label="Valor">200,00</td>
+          <td data-label="Período">01/01/2023 - 01/31/2023</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
